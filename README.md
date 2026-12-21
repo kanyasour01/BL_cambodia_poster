@@ -13,7 +13,7 @@ Client: THE BLUE STUDIO
 4. Dara Rachna Sokhak
 
 ## Responsibility/Role
-Here are the roles and responsibilities that each member has in this project.
+Here are the roles and responsibility that each member are participating in this project.
 Team Lead: Sokanya Sour
 Designer(s): Sokanya, Rachna, Vibolratana, Sereyrotha
 Reviewer: Sereyrotha 
