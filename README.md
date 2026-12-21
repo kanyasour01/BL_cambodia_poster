@@ -1,8 +1,8 @@
 # BL_cambodia_poster
 Poster Overview
-Design 2 posters showcasing Cambodia's 2 main unesco (Cha Pei Dong Wang & Traditional Clothing ) 
+Design 2 posters showcasing Cambodia's 2 main UNESCO (Cha Pei Dong Wang & Traditional Clothing ) 
 
-Purpose: Design posters to showcase Cambodia's culture and identity on social media (facebook platform) 
+Purpose: Design posters to showcase Cambodia's culture and identity on social media (Facebook platform) 
 
 Client: THE BLUE STUDIO
 
@@ -13,7 +13,7 @@ Client: THE BLUE STUDIO
 4. Dara Rachna Sokhak
 
 ## Responsibility/Role
-Here are the roles and responsibility that each member are participating in this project.
+Here are the roles and responsibilities that each member has in this project.
 Team Lead: Sokanya Sour
 Designer(s): Sokanya, Rachna, Vibolratana, Sereyrotha
 Reviewer: Sereyrotha 
@@ -27,7 +27,7 @@ Approver: Client
 2. Sereyrotha
 
 ## File Structure
-BL_cambodia_poster : main branch
+BL_cambodia_poster: main branch
 <<<<<<< Updated upstream
 |_BL_feature/poster01
 |_BL_feature/poster02
