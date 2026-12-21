@@ -28,20 +28,13 @@ Approver: Client
 
 ## File Structure
 BL_cambodia_poster: main branch
-<<<<<<< Updated upstream
-|_BL_feature/poster01
-|_BL_feature/poster02
-=======
-    |_deliverables
-|_BL_feature/poster01_chapei
-    |_working_folder_poster01
-    |_review_poster01
-|_BL_feature/poster02_wedding
-    |_working_folder_poster02
-    |_review_poster02
-|_BL_feature/references
-    |_source
-        |_BL_poster_document
-        |_BL_poster_reference
->>>>>>> Stashed changes
+    deliverables
+ BL_feature/poster01_chapei
+    working_folder_poster01
+ BL_feature/poster02_wedding
+    working_folder_poster02
+ BL_feature/references
+    source
+        BL_poster_document
+        BL_poster_reference
 
