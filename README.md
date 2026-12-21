@@ -17,7 +17,8 @@ Here are the roles and responsibilities that each member has in this project.
 Team Lead: Sokanya Sour
 Designer(s): Sokanya, Rachna, Vibolratana, Sereyrotha
 Reviewer: Sereyrotha 
-Approver: Client
+Approver: Rachna
+Release owner: Client
 ### Chapie Dong Wang Poster 
 1. Sokanya 
 2. Rachna
@@ -27,14 +28,18 @@ Approver: Client
 2. Sereyrotha
 
 ## File Structure
-BL_cambodia_poster: main branch
-    deliverables
- BL_feature/poster01_chapei
-    working_folder_poster01
- BL_feature/poster02_wedding
-    working_folder_poster02
- BL_feature/references
-    source
-        BL_poster_document
-        BL_poster_reference
+1. BL_cambodia_poster: main branch
+   - README.md
+   - CHANGELOG.md
+   - deliverables
+   -     client_review
+   ### branch
+ 1. BL_feature/poster01_chapei
+    - working_folder_poster01
+ 2. BL_feature/poster02_wedding
+    - working_folder_poster02
+ 3. BL_feature/references
+    - source
+    -     BL_poster_document
+    -     BL_poster_reference
 
