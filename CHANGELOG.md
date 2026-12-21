@@ -1,5 +1,11 @@
 # Changelog 
  
+- Update README.md (2026-12-21) [4593e9f]
+- Update README.md (2026-12-21) [db6ad65]
+- Override README.md (2026-12-21) [c1207a7]
+- Add theme color to source file (2026-12-21) [e5c4caa]
+- Create BL_poster01_chapei_archrive.jpg (2026-12-21) [c43018a]
+- Update CHANGELOG.md (2026-12-21) [5fafdd6]
 - Revise team roles and improve file structure in README (2026-12-21) [68e465f]
 - Add work into working folder (2026-12-21) [004ab61]
 - Add works into working folder (2026-12-21) [cda9be0]
